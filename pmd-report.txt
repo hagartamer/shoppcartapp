@@ -1,0 +1,3 @@
+C:\Users\Pou\OneDrive\Documents\NetBeansProjects\shopcartapp\src\main\java\com\mycompany\shopcartapp\FilePersistence.java:5:	UseUtilityClass:	This utility class has a non-private constructor
+C:\Users\Pou\OneDrive\Documents\NetBeansProjects\shopcartapp\src\main\java\com\mycompany\shopcartapp\Shopcartapp.java:4:	UseUtilityClass:	This utility class has a non-private constructor
+C:\Users\Pou\OneDrive\Documents\NetBeansProjects\shopcartapp\src\main\java\com\mycompany\shopcartapp\Shopcartapp.java:9:	CloseResource:	Ensure that resources like this Scanner object are closed after use

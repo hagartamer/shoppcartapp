@@ -1,0 +1,7 @@
+com\mycompany\shopcartapp\ShopManager.class
+com\mycompany\shopcartapp\FilePersistence.class
+com\mycompany\shopcartapp\Shopcartapp.class
+com\mycompany\shopcartapp\InsufficientStockException.class
+com\mycompany\shopcartapp\Cart.class
+com\mycompany\shopcartapp\Product.class
+com\mycompany\shopcartapp\CartItem.class
